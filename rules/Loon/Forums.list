@@ -1,0 +1,50 @@
+# NAME: Forums
+# AUTHOR: CASIUNA
+# UPDATED: 2026-12-28
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 37
+# TOTAL: 38
+
+# VPS / Hosting / MJJ
+DOMAIN-SUFFIX,nodeseek.com
+DOMAIN-SUFFIX,deepflood.com
+DOMAIN-SUFFIX,nodeimage.com
+DOMAIN-SUFFIX,hostloc.com
+DOMAIN-SUFFIX,nodeloc.com
+DOMAIN-SUFFIX,lowendtalk.com
+DOMAIN-SUFFIX,lowendspirit.com
+DOMAIN-SUFFIX,lowendbox.com
+DOMAIN-SUFFIX,webhostingtalk.com
+DOMAIN-SUFFIX,naixi.net
+DOMAIN-SUFFIX,hostevaluate.com
+DOMAIN-SUFFIX,mjjbox.com
+DOMAIN-SUFFIX,dalao.net
+DOMAIN-SUFFIX,bing.you
+DOMAIN-SUFFIX,dalao.cc
+DOMAIN-SUFFIX,assbbs.com
+
+# Tech / Developer Communities
+DOMAIN-SUFFIX,linux.do
+DOMAIN-SUFFIX,linuxdo.org
+DOMAIN-SUFFIX,ldstatic.com
+DOMAIN-SUFFIX,idcflare.com
+DOMAIN-SUFFIX,v2ex.com
+DOMAIN-SUFFIX,v2ex.co
+DOMAIN-SUFFIX,sov2ex.com
+DOMAIN,news.ycombinator.com
+DOMAIN-SUFFIX,lobste.rs
+
+# Hardware / Homelab / Digital
+DOMAIN-SUFFIX,hardforum.com
+DOMAIN-SUFFIX,forums.servethehome.com
+DOMAIN-SUFFIX,forum.level1techs.com
+DOMAIN-SUFFIX,linustechtips.com
+DOMAIN-SUFFIX,techpowerup.com
+DOMAIN-SUFFIX,forums.anandtech.com
+DOMAIN-SUFFIX,forums.tomshardware.com
+DOMAIN-SUFFIX,forum.proxmox.com
+DOMAIN-SUFFIX,forums.unraid.net
+DOMAIN-SUFFIX,forum.openwrt.org
+DOMAIN-SUFFIX,forums.truenas.com
+DOMAIN-SUFFIX,mobile01.com
+DOMAIN-SUFFIX,ptt.cc
