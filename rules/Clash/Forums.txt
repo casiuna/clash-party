@@ -1,0 +1,45 @@
+# NAME: Forums
+# AUTHOR: CASIUNA
+# UPDATED: 2026-12-28
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 37
+# TOTAL: 38
+
+news.ycombinator.com
++.assbbs.com
++.bing.you
++.dalao.cc
++.dalao.net
++.deepflood.com
++.forum.level1techs.com
++.forum.openwrt.org
++.forum.proxmox.com
++.forums.anandtech.com
++.forums.servethehome.com
++.forums.tomshardware.com
++.forums.truenas.com
++.forums.unraid.net
++.hardforum.com
++.hostevaluate.com
++.hostloc.com
++.idcflare.com
++.ldstatic.com
++.linustechtips.com
++.linux.do
++.linuxdo.org
++.lobste.rs
++.lowendbox.com
++.lowendspirit.com
++.lowendtalk.com
++.mjjbox.com
++.mobile01.com
++.naixi.net
++.nodeimage.com
++.nodeloc.com
++.nodeseek.com
++.ptt.cc
++.sov2ex.com
++.techpowerup.com
++.v2ex.co
++.v2ex.com
++.webhostingtalk.com
